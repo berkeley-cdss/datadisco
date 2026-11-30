@@ -35,188 +35,196 @@ The Fall 2026 awardees will be announced at the Symposium on Wednesday, December
 ## Poster Categories
 
 ## Environment
-**AI-Driven Renewable Energy Forecasting: Predictive Modeling for Solar, Wind, and Hydro**  
-Ethan Xu, Chris Chen, Dabin Chon, Aditya Das, Daniil Kardava  
-Mentored by Detelina Ivanova, Climformatics Inc.  
+**Behind-the-Meter Energy Demand Forecasting: Comparing Time-Series Models and LLMs: A Restaurant Case Study**  
+Chris Chen, Aditya Das  
+Mentored by Detelina Ivanova, Subarna Bhattacharya, Climformatics Inc.  
 
-**Assessing Climate Resilience in California School Safety Plans**  
-Luiza Coimbra Sanabria, Zoe Skigen, Justin Shen, Bridgette Lai  
-Mentored by Sarah Whiting, Ten Strands  
+**Forecasting Tomorrow’s Sunlight: Machine-learning forecasts of GHI, DNI and DHI 12 hours ahead for Hanford, California**  
+Ethan Xu, Dabin Chon  
+Mentored by Detelina Ivanova, Subarna Bhattacharyya, Climformatics Inc.  
 
-**Assessing Environmental Justice and Equity Outcomes of California's Organic Waste Transition**  
-Sage Cao, Albert Wong, Stesha Simon, Hanzhen Yu  
+**Assessing Climate Resilience in California Comprehensive School Safety Plans**  
+Z Skigen, Luiza Coimbra Sanabria, Justin Shen, Bridgette Lai  
+Mentored by Judy He, Ten Strands  
+
+**Outcomes of California’s Organic Waste Transition: Compost Infrastructure Expansion and Environmental Justice**  
+Sage Cao, Stesha Simon, Hanzhen Yu, Albert Wong  
 Mentored by Kristida Chhour, UC Berkeley  
 
-**Aurora Feature Identification from All-Sky Imagers in Antarctica**  
-Winston Lin, Pak To Paco Lau, Sumedh Borkar, Nandini Prasad, Brayden Yang  
+**Evaluating Auroral Image Classifiers for the Antarctic Geophysical Observatory**  
+Paco Lau, Sumedh Borkar, Nandini Prasad, Harry Wang, Brayden Yang, Winston Lin  
 Mentored by Yen-Jung Wu, Space Science Lab, UC Berkeley  
 
-**Expanding California TK–12 Environmental and Climate Action Data Indicators**  
-Jayden Gu, Nata Petrovi, Jasamarbir Arora, Lillian Yao, Aritra Nag, Kevin Phongsa, Tristan Tan, Darren Lee, Yiyi Wang  
-Mentored by Sarah Whiting, Ten Strands  
+**Ten Strands: Expanding California TK–12 Environmental and Climate Action Data Indicators**  
+Jasamarbir Singh Arora, Jayden Gu, Darren Lee, Yiyi Wang, Lillian Yao  
+Mentored by Judy He, Sarah Whiting, Ten Strands  
 
-**Predicting Shear Wave Velocity from Well Logs**  
-Ngan Nguyen, Hoang Nhat Huy Nguyen, Katie Nguyen  
-Mentored by Kimberly Baldwin, Bureau of Ocean Energy Management (BOEM)  
+**Major Gaps in Environmental Action Exist Across Political and Geographic Lines**  
+Aritra Nag, Nata Petrovi, Kevin Phongsa, Tristan Tan  
+Mentored by Judy He, Sarah Whiting, Ten Strands  
 
-**Statistical Data Validation and Air Pollution Plume Detection for Air Quality Sensor Network in the Bay Area**  
-Zacharia Makari, Alison Chen, Xinru Lin  
+**Predicting Shear Wave Velocity from Well Logs: Visualization, Machine Learning, and Physics-Informed Bayesian Modeling**  
+Huy Nguyen, Katie Nguyen, Griselda Nguyen  
+Mentored by Kevin Smith, Kimberly Baldwin, Bureau of Ocean Energy Management (BOEM)  
+
+**Automated Error Detection for Air Quality Sensors**  
+Alison Chen, Xinru Lin, Zacharia Makari  
 Mentored by Danika Heaney, BEACO2N Project with Cohen Lab at UC Berkeley  
 
 
 ## Business
-**ClipQuotes: Computer Vision & Multimodal Media Processing**  
-Austin Tenbrink, Saumit Reddy Kodakandla  
+**Automatic Video and Audio Editing to Make Life Easier for Content Creators: Clip Quotes: transcript search and motion tracking for short-form video**  
+Saumit Reddy Kodakandla, Austin Tenbrink  
 Mentored by Kenneth Kron, AikiField  
 
-**COFAIR: Community Sentiment & Outbound Efficacy Lab**  
-Wisdom Li, Aydan Gonzalez, Bianca Cardona  
-Mentored by Nick Cawthon, COFAIR  
+**Routing donated AI capacity through a token exchange platform**  
+Bianca Cardona, Aydan Gonzalez, Wisdom Li  
+Mentored by Nick Cawthon, Ashish Singh, COFAIR  
 
-**Measuring Effectiveness of Boards of Directors: Driving Accountability & Transparency**  
-Youn Aung, Ian Lin, Cheng Yeh Tsai, Sihan Zhou, Stefan Perkovic  
-Mentored by Brittni Levinson Will, Pilothouse  
+**Measuring Effectiveness of Boards of Directors: Who Do Shareholders Vote Against and What Happens Next?**  
+Stefan Perkovic, Ian Lin, Youn Aung, Yale Tsai  
+Mentored by Brittni Levinson Will, Canon Stringer, Pilothouse  
 
-**Personal Performance Tracker for Group Project Work**  
-Anoushka Bhogra, Chloe Park, Alexandru Umbresi, Prashant Vaid, Kayley Chan, Kayley Minh-Ha Chan  
+**Personal Performance Tracker for Group Work: Evaluating AI Detection of Effective Teamwork Behaviors**  
+Alexandru Umbresi, Anna Bhogra, Chloe Park, Kayley Chan, Prashant Vaid  
 Mentored by Dhushan Thevarajah, Coeuraj  
 
-**PortfolioPulse: Predicting Delivery Risk and Optimizing Enterprise Project Portfolios Using ALM Data**  
-Mary Mao, Tao Scohy, Ethan Jones, Sophia Yin  
-Mentored by Wiselin Mathuram, International Business Consultants LLC  
+**PortfolioPulse: Why Software Release Forecasts Miss the Mark / What we learned about richer project data, long delays, and the limits of historical records**  
+Sophia (Yizai) Yin, Ethan Jones, Mary Mao, Tao Scohy  
+Mentored by Wiselin Dhas Mathuram, International Business Consultants LLC  
 
 
 ## Education
-**AI Governance for Higher Education Institutions**  
-Ria Sharma, Jasmine Trujillo Mata, Ian Mendoza Juarez, Hannah Shan, Nathan Chen, Sanjana Anand  
-Mentored by Christine Fostvedt-Mills, HewardMills  
+**Qualitative Analysis Reveals Gaps in UC Berkeley’s AI Usage Policy**  
+Ian Alexis Mendoza Juarez, Jasmine Lucero Trujillo Mata, Hannah Shan, Ria Sharma  
+Mentored by Elena Guanuna, HewardMills  
 
-**LLM Tutors for All: Benchmarking Framework for Educational Large Language Models**  
-Justin Le, Yiran Hu, Lindsay Lai, Khas-Erdene Tsogtsaikhan, Christopher Mach  
+**Benchmark the Tutor, Not the Model: Teaching Quality, Cost, and Speed of LLM Course Tutors**  
+Christopher Mach, Justin Le, Lindsay Lai, Yiran Hu, Isaac Chung  
 Mentored by Edwin Vargas Navarro, UC Berkeley – Data Science Undergraduate Studies (DSUS)  
 
-**Text Simplification for Children: Representational Difference between Human Educators and Large Language Models**  
-Leila Chulani, Namira Khanum, Miguel Angel Contreras, Emily Markova, Isole Kim  
+**What happens to numbers when you simplify with AI? / How human editors and LLMs express the same facts in texts adapted to a fourth-grade reading level**  
+Isole Kim, Emily Markova, Namira Khanum, Leila Chulani, Miguel Contreras  
 Mentored by Anastasia Smirnova, San Francisco State University  
+
+**Beyond Attention: Data-Driven AI Learning Support for Girls with ADHD**  
+Hwayoung Shin  
+Mentored by Jolie Lam  
 
 
 ## Medicine & Public Health
-**Agentic Drug Design: Medicinal Chemistry Multi-Property Optimization**  
-Xinlan Ying, Maryan Le, Jonah Cha, Raymond Gao  
-Mentored by Alan Cheng, Merck & Co.  
+**Can AI Agents Design Better Drug Candidates? / Docking-Guided Molecular Optimization Targeting Factor IIa (Thrombin)**  
+Nathan Ye, Jonathan Yu, John Han, Jingyi Lu  
+Mentored by Alan Cheng, Alec Glisman, David He, Yunsie Chung, Hyeyun Jung, Xiaodong Zhu, Merck & Co.  
 
-**Agentic Drug Design: Optimization for Therapeutic Potency**  
-Nathan Ye, Jonathan Yu, Nikhil Kotta, John Han, Jingyi Lu  
-Mentored by Alan Cheng, Merck & Co.  
-
-**AI for Science Discovery and Knowledge Evaluation/Management**  
-Tianyi Li, Ganesh Karayi, Nicholas Lawrence, Victoria Ogunmakinwa, Arshad Shiju  
+**Streamlining and Digitizing Student Engagement and AI Processes for Efficient Rapid Review of Preprints**  
+Victoria Ogunmakinwa, Arshad Shiju  
 Mentored by Hildy Fong Baker, Rapid Reviews\Infectious Diseases (RR\ID)  
 
-**Building a Foundation Model for Volumetric Electron Microscopy Image Segmentation**  
-Ishanth Hombaiah, Srijon Mandal, Kevin Cao  
-Mentored by Gunes Parlakgul, University of California, Berkeley  
+**Building Foundation Models for Accurate 2D and 3D Cell Organelle Annotation**  
+Kevin Cao, Ishanth Hombaiah, Srijon Mandal  
+Mentored by Güneş Parlakgül, University of California, Berkeley  
 
-**Data Science for Space Biology**  
-Jonathan Ngai, Shirley Wu, John Andrianopoulos, Anika Bhutani  
+**Do Deep Models Help Predict Protein from RNA? Building a Baseline for Spaceflight Biology**  
+John Andrianopoulos, Anika Bhutani, Jonathan Ngai, Shirley Wu  
 Mentored by Walter Alvarado, NASA Ames Research Center  
 
-**Further Development of the UC Berkeley DNA Sequencing Facility’s Sample Submission Portal**  
-Aanvi Koolwal, Tiantong Lu, Apple Mistry  
+**Making DNA Sample Submission Easier and More Reliable**  
+Apple Mistry  
 Mentored by Scott Geller, UC Berkeley DNA Sequencing Facility  
 
-**Mapping the Robotic Humanoid & Physical AI in Healthcare Ecosystem**  
-Jing Ee Ong, Calvin Moon, Sotaro Ichii  
-Mentored by Jolie Lam, The CITRIS and the Banatao Institute  
+**Shaping the Next Decade of Healthcare: Mapping the Robotic Humanoid & Physical AI Ecosystem**  
+Calvin Moon, Jing Ee Ong, Sotaro Ichii  
+Mentored by Jolie Lam, Omar Aslai, The CITRIS and the Banatao Institute  
 
-**Quantifying the Predictive Relationships among Transcription Factor Binding, Gene Expression, and Fitness**  
-Arya Gurumukhi, Vanessa Lopez-Solorio, Yutong Cui, Madison Duong, Maya Alkhabaz  
+**Improving Data Analysis Methods to Study Bacteria Growth**  
+Arya Gurumukhi, Yutong Cui, Maya Alkhabaz, Madison Duong, Vanessa Lopez-Solorio  
 Mentored by Mitchell Thompson, Lawrence Berkeley National Laboratory  
 
-**Using AI to Predict Chemical Reaction Products**  
-Tanya Goel, Jedrick Espiritu, Isha Popat, Patrick Chi  
+**Comparing Sequence-Based and Mechanism-Based Models for Chemical Reaction Prediction**  
+Isha Popat, Jederick Espiritu, Tanya Goel, Patrick Chi  
 Mentored by Goran Muric, InferLink Corporation  
 
 
 ## Public Policy & Social Science
-**Civic Flourishing Index**  
-Sosun Yim, Yu-Wen Wang, Siyu Lin, Sriya Bandarupalli, Annika Hambali  
-Mentored by Nela Mrchkovska and David Wilson, UC Berkeley, Goldman School of Public Policy  
+**A Tool to Measure Civic Flourishing in U.S. Counties**  
+Sriya Bandarupalli, Annika Hambali, Nini Wang, Siyu Lin, Sosun Yim  
+Mentored by Nela Mrchkovska, UC Berkeley, Goldman School of Public Policy  
 
-**Computer Vision Challenge: Building an Open-Source Platform for Books and Ancient Texts**  
-Shrey Vishen, Qifeng Shao, Edward Lin, Varun Datta, Evan Lee  
+**Reading & Translating Cuneiform with Machine Learning**  
+Eddie Lin, Evan Lee, Qifeng Shao, Varun Datta  
 Mentored by Adam Anderson, FactGrid  
 
-**Decline in Foster Youth Census: Internal and External Drivers and Shifts in Youth Profiles**  
-Harry Yin, Megan Nguyen, Charles Ding  
-Mentored by Alex Borja, Aspiranet  
+**A Shrinking Market and Too Few Homes for Teens: Why Aspiranet is caring for fewer foster children, 2020 to 2025**  
+Harry Yin, Megan Nguyen  
+Mentored by Alex Borja, Vanessa Flores, Aspiranet  
 
-**FactGrid Toolkit for Historical Knowledge Graphs and Ancient Languages**  
-Xinyan Li, Sruti Medavaram, Rabah Babaci, Neel Panchumarthi  
+**Linking Cuneiform Words to a Knowledge Graph: Open Tools for Sumerian and Akkadian**  
+Neel Panchumarthi, Grace Li, Sruti Medavaram, Rabah Babaci  
 Mentored by Adam Anderson, FactGrid  
 
 **Mapping the AI Licensing Ecosystem**  
-Alexandra Popusoi, Shivani Wadhwa, Reva Gokhale, Parshv Patel, Sanjana Alluri  
+Parshv Patel, Alexandra Popusoi, Shivani Wadhwa, Reva Gokhale  
 Mentored by Allison Schmitt, University of Oregon School of Law  
 
-**Monterey County Food Funding Atlas: Finding Every Dollar Allocated for Food Programs in Monterey County**  
-Harrison Yuan, Noah Lam, David Bang, Christopher Arriaza, Un Ieng Sit  
+**Following the Public Food Dollar: How the Pandemic Reshaped Food Assistance Funding in Monterey County, 2018–2026**  
+Christopher Arriaza, Harrison Yuan, Un leng (Michelle) Sit, David Bang  
 Mentored by Melissa Kendrick, Food Bank for Monterey County  
 
-**PATH: The Project on Arms Trade History**  
-Hinson Yuen, Xinran Xu, Jiali Zhu, Justin Lee, Michelle Zhu  
+**Cleaning and Standardizing Weapons Trade Data for Historical Analysis**  
+Justin Lee, Xinran Xu, Bennie Zhu, Michelle Zhu  
 Mentored by Brian DeLay, UC Berkeley History Department  
 
-**Recovering and Organizing James Bradford DeLong's Weblog Archives**  
-Nicole Shimamoto, Jason Zeng, Emily Liang  
-Mentored by James Bradford DeLong, DeLong's Grasping Reality SubStack  
+**Recovering and Organizing J. Bradford DeLong’s Weblog Archives**  
+Jason Zeng, Nicole Shimamoto  
+Mentored by J. Bradford DeLong, DeLong's Grasping Reality SubStack  
 
-**San Mateo County Housing Precarity Report**  
-Lawrenze Vigo, Asher Lee Nguyen, Julio Diaz, Esha Bansiya  
-Mentored by Tim Thomas, Eviction Research Network (ERN) at UC Berkeley  
+**The Cost of Housing Stability: How Housing Costs and Demographic Changes Impacts Renter Security & Displacement**  
+Julio Diaz, Esha Bansiya, Lawrenze Vigo, Asher Nguyen  
+Mentored by Reily Fairchild, Tim Thomas, Aaron Culich, Eviction Research Network (ERN) at UC Berkeley  
 
-**Scaling a Legal Reasoning AI: Evaluation, Analytics & Institutional Reach**  
-Arjun Kelkar, Hwayoung Shin  
+**Conflict Query: Can an AI Assistant Answer UC Berkeley’s Conflict-of-Interest Questions Like an Expert?**  
+Arjun Kelkar, Viktor Gonzalez  
 Mentored by Lawrence Ebringer, ConflictQuery  
 
-**Seeds of Peace**  
-Justin Kim, Meiting Liu, Annie Lin, Kayla Nguyen  
-Mentored by Juliana Schroeder, Social and Moral Judgment Lab  
+**Analyzing the Impact of Youth Civic Exchange Programs Using Natural Language Processing**  
+Annie Lin, Justin Kim, Kayla Nguyen, Meiting Liu, Juwairia Shoaib  
+Mentored by Anne Marie Green, Julianna Schroeder, Social and Moral Judgment Lab  
 
 **Mapping Scholarship Patterns in Urban Research, 1990–2025**  
 Eden Huang  
-Mentored by Karen Chapple, Urban Displacement Project  
+Mentored by Aniket Kali, Urban Displacement Project  
 
 
 ## Engineering
-**Deep Temporal Sequence Modeling for Time Series Classification**  
-Kevin Huang, Julian Widmer  
-Mentored by John Wu, Lawrence Berkeley National Laboratory  
+**Mamba vs TE-TCN for Network Traffic Classification**  
+Julian Widmer, Kevin Huang  
+Mentored by Alex Sim, Jinoh Kim, K. John Wu, Lawrence Berkeley National Laboratory  
 
-**KnaiTai Open Initiative: Programming Knowledge Native AI**  
-Angie Wang, Ojasvi Shrivastava, Ishan Mysore, Rahul Sathyanarayanan, Abirami Kumar  
+**When a Patient’s Clinical Picture Changes, Can AI Tell When a Care Decision Needs Rechecking?**  
+Abirami K., Ishan M., Rahul S., Ojasvi S.  
 Mentored by Naveen Ashish, KnaiTai Open Initiative  
 
-**Neural Search for Scientific Data: Contrastive Learning and Optimal Transport for Crystal Identification**  
-Janelle Sampson, Hannah Chin, Aryan Jain, Ayush Guha  
+**Improving Identification of Unknown Materials from Noisy X-ray Data**  
+Aryan Jain, Ayush Guha, Hannah Chin, Janelle Sampson  
 Mentored by William Ratcliff, National Institute of Standards and Technology  
 
-**Time Series Analysis of Network Utilization for Distributed Scientific Workflows**  
-Nishanth Koushik, Yingxin Deng, Braedyn Thompson, Jiahui Chen  
-Mentored by John Wu, Lawrence Berkeley National Laboratory  
+**Forecasting Scientific Network Utilization**  
+Braedyn Thompson, Yingxin Deng, Bella Jiahui Chen, Nishanth Koushik  
+Mentored by John Wu, Alex Sim, Lawrence Berkeley National Laboratory  
 
-**AI Training for Architectural Design**  
-Krithika Muralidhar, Yuqian Jiang  
-Mentored by Dave Alpert, Geopogo  
+**Can AI Build Accurate 3D Models in Minutes?**  
+Jay Jiang, Krithika Muralidhar  
+Mentored by Michael Hoppe, Dave Alpert, Geopogo  
 
-**Neural Voice Cloning Research**  
-Yi Kei Yan, Medha Rakesh  
+**Which Open-Source Model Produces the Most Natural Voice Clone?**  
+Lola Yan, Medha Rakesh  
 Mentored by Kenneth Kron, AikiField  
 
-**Abstraction and Self-Critique for Open-Question Discovery**  
-Zihao Yan, Catherine Wang, Christopher Vu, Jiahang He, Hiram Lannes  
+**Where does a self-driving AI fail? / Do a driving AI’s inner signals reveal its blind spots better than what its camera sees?**  
+Jason He, Hiram Lannes, Christopher Vu, Catherine Wang, Jerry Yan  
 Mentored by Ryan Lingo, 99P Labs / Honda Research Institute, US  
 
-**Traction-Power Substation Observations**  
-Aryan Achuthan, Leonardo Ragogna, Yifan Yang  
-Mentored by Yu Shen, BART
+**Investigating the Impact of Power Quality on BART Trains**  
+Aryan Achuthan, Leonardo Ragogna, Yifan (Katy) Yang  
+Mentored by Yu Shen, Javier Nunez, BART
