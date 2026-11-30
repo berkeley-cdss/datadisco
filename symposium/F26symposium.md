@@ -37,7 +37,7 @@ The Fall 2026 awardees will be announced at the Symposium on Wednesday, December
 ## Environment
 **Behind-the-Meter Energy Demand Forecasting: Comparing Time-Series Models and LLMs: A Restaurant Case Study**  
 Chris Chen, Aditya Das  
-Mentored by Detelina Ivanova, Subarna Bhattacharya, Climformatics Inc.  
+Mentored by Detelina Ivanova, Subarna Bhattacharyya, Climformatics Inc.  
 
 **Forecasting Tomorrow’s Sunlight: Machine-learning forecasts of GHI, DNI and DHI 12 hours ahead for Hanford, California**  
 Ethan Xu, Dabin Chon  
@@ -109,7 +109,7 @@ Mentored by Anastasia Smirnova, San Francisco State University
 
 **Beyond Attention: Data-Driven AI Learning Support for Girls with ADHD**  
 Hwayoung Shin  
-Mentored by Jolie Lam  
+Mentored by Jolie Lam, The CITRIS and the Banatao Institute  
 
 
 ## Medicine & Public Health
