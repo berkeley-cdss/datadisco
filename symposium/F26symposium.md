@@ -57,11 +57,11 @@ Mentored by Yen-Jung Wu, Space Science Lab, UC Berkeley
 
 **Ten Strands: Expanding California TK–12 Environmental and Climate Action Data Indicators**  
 Jasamarbir Singh Arora, Jayden Gu, Darren Lee, Yiyi Wang, Lillian Yao  
-Mentored by Judy He, Sarah Whiting, Ten Strands  
+Mentored by Sarah Whiting and Judy He, Ten Strands  
 
 **Major Gaps in Environmental Action Exist Across Political and Geographic Lines**  
 Aritra Nag, Nata Petrovi, Kevin Phongsa, Tristan Tan  
-Mentored by Judy He, Sarah Whiting, Ten Strands  
+Mentored by Sarah Whiting and Judy He, Ten Strands  
 
 **Predicting Shear Wave Velocity from Well Logs: Visualization, Machine Learning, and Physics-Informed Bayesian Modeling**  
 Huy Nguyen, Katie Nguyen, Griselda Nguyen  
