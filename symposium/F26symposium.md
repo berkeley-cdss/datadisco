@@ -45,7 +45,7 @@ Mentored by Detelina Ivanova, Subarna Bhattacharyya, Climformatics Inc.
 
 **Assessing Climate Resilience in California Comprehensive School Safety Plans**  
 Z Skigen, Luiza Coimbra Sanabria, Justin Shen, Bridgette Lai  
-Mentored by Judy He, Ten Strands  
+Mentored by Sarah Whiting and Judy He, Ten Strands  
 
 **Outcomes of California’s Organic Waste Transition: Compost Infrastructure Expansion and Environmental Justice**  
 Sage Cao, Stesha Simon, Hanzhen Yu, Albert Wong  
